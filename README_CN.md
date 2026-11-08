@@ -3,7 +3,7 @@
 开源 AI Agent 技能集，适用于 [OpenClaw](https://github.com/anthropics/openclaw) 和 Claude Code。
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-13-green)]()
+[![Skills](https://img.shields.io/badge/skills-12-green)]()
 
 [🇺🇸 English](README.md)
 
@@ -57,7 +57,8 @@ for skill in skills/*/; do cp -r "$skill" ~/.openclaw/skills/; done
 | [curator-pipeline](skills/curator-pipeline/) | 策展流水线 — 把 YouTube 逐字稿、文章 URL 或粘贴文本转成可在小红书销售的 HTML PPT 产品 | 写作 |
 | [handoff](skills/handoff/) | 跨 agent 工作交接协议 — 交出时写实 HANDOFF.md + 留干净工作区，接手时先与 git 真实状态对账再开工 | 工作流 |
 | [agnes-ai](skills/agnes-ai/) | Agnes AI 图片和视频生成 — 文生图/图生图，文/图/多图/关键帧生视频（异步），结果自动下载到本地 | 创意 |
-| [game-forge](skills/game-forge/) | 一句话到可交付游戏：需求梳理 → 生成 → 转微信小游戏或单文件网页 → 自动试玩断言 | 创意 |
+
+> **game-forge** 已拆分为独立项目：[guihai24/game-forge](https://github.com/guihai24/game-forge) —— 它是带运行时依赖的交付流水线，不是自包含技能。
 
 ## 安装
 
