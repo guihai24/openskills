@@ -3,7 +3,7 @@
 Open-source AI agent skills for [OpenClaw](https://github.com/anthropics/openclaw) and Claude Code.
 
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
-[![Skills](https://img.shields.io/badge/skills-12-green)]()
+[![Skills](https://img.shields.io/badge/skills-13-green)]()
 
 [🇨🇳 中文版](README_CN.md)
 
@@ -57,6 +57,7 @@ for skill in skills/*/; do cp -r "$skill" ~/.openclaw/skills/; done
 | [curator-pipeline](skills/curator-pipeline/) | Curation pipeline — turn YouTube transcripts, article URLs, or pasted text into sellable HTML-PPT products | Writing |
 | [handoff](skills/handoff/) | Cross-agent work handoff protocol — factual HANDOFF.md + clean worktree on the way out, reconcile against real git state before picking up | Workflow |
 | [agnes-ai](skills/agnes-ai/) | Agnes AI image AND video generation — text/image-to-image, plus text/image/multi-image/keyframe video (async), results auto-downloaded locally | Creative |
+| [game-forge](skills/game-forge/) | One sentence → shippable game: requirement intake, generation, WeChat mini-game or single-file web build, automated play-test assertions | Creative |
 
 ## Installation
 
