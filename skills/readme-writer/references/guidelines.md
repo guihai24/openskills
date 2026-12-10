@@ -14,12 +14,28 @@
 - **减法预算（Screen Budget）**：未折叠正文控制在 **150–220 行（约 3–4 屏）**。
 - **反文字墙（Anti-Wall-of-Text）**：前置要求拆为 2–3 条短清单（每条 ≤ 25 字），普通列表项严格 ≤ 60 字，禁止在一条 bullet 内用分号和长括号连塞 100 字。
 
-### 1.2 Hero 视觉层级与经典徽章规范
+### 1.2 Hero 视觉层级与徽章选配词典（有限配方 + 硬约束）
 - **固定顺序**：`<h1> 主标题` → `均衡两行副标题（<br />）` → `3–5 枚经典 style=flat Badges` → `锚点导航` → `首屏视觉锤`。
-- **徽章样式与配色铁律**：
-  - 首选 **`style=flat`**（3px 微圆角，亮/暗双模式均利落），**左半保留 Shields.io 默认深灰 `#555`（严禁把左半改成浅米色/浅灰，贴在白底上显得发脏融底）**；
-  - 右半控制在 **2–3 种经典工程语义色**（深藏青 `#0F172A`、经典蓝 `#2563EB`、翡翠绿 `#059669`、石板灰 `#475569`），**每侧只写 1 个短词**（如 `version | v0.2.0`、`Python | 3.11+`、`Deploy | Docker`、`License | MIT`）；
-  - **动态真数据 > 静态自写**：公开项目优先放真实的 `Release`、`CI passing`、包版本；避免把全套技术栈塞成 5 枚长文标签墙；私有或未配 CI 仓库严禁挂 404 Release / 虚假 CI 徽章。
+- **3 条硬视觉约束（防自由发挥翻车）**：
+  1. **样式与左底**：默认用 **`style=flat`**（3px 微圆角，亮/暗双模式均利落），**左半保留 Shields.io 默认深灰 `#555`**（严禁改成浅米/白底导致融底发脏）；`plastic` 已淘汰、`for-the-badge` 偏粗重仅限营销向、`social` 仅适合 Stars；
+  2. **右底禁撞色**：右侧严禁选用与 `#555` 明度相近的中灰/石板灰（如 `#475569`、`#64748B`、`#57534E`），必须从下方 **安全色盘** 选 2–3 色拉开层次；
+  3. **三段式图标锁定纯白**：推荐使用「图标 + 类型 + 值」三段式（`&logo=<slug>&logoColor=white`），**必须固定 `logoColor=white`** 防止深色品牌图标隐身或彩色图标变花脸；每侧只写 1 个短词，总数控在 3–5 枚单行排开。
+
+**安全右底色盘（均与默认 `#555` 左底拉开清晰对比）**：
+- `#0F172A`（极深藏青：版本号 / Release）
+- `#2563EB`（钴蓝：Python / TypeScript / 主语言运行时）
+- `#0891B2`（青蓝：Docker / Go / 协议与部署机制）
+- `#059669`（翡翠绿：License MIT / CI passing / 健康状态）
+- `#D97706`（暖琥珀：Rust / 重点生态或警示标签，按需点缀 ≤ 1 枚）
+
+**按项目阶段与模态的推荐搭配（优先动态真数据，私有/未配 CI 禁造假）**：
+
+| 场景 / 模态 | 推荐 3–5 枚经典组合 | 常用 SimpleIcons `logo=` 参考 |
+| :--- | :--- | :--- |
+| **私有 / 冷启动自托管应用** | `version` + `主语言` + `Deploy (Docker)` + `License` | `git` / `python` / `docker` / `opensourceinitiative` |
+| **公开 CLI / SDK / 开源库** | `GitHub Release` + `CI passing` + `PyPI/npm` + `运行时` + `License` | `github` / `githubactions` / `pypi` / `npm` / `rust` / `go` / `nodedotjs` |
+| **浏览器 / IDE 扩展插件** | `Store 商店安装` + `Release` + `License` | `googlechrome` / `visualstudiocode` / `raycast` |
+| **知识教程 / Awesome 清单** | `Awesome` + `License` + `Last Commit`（2–3 枚） | `awesomelists` / `creativecommons` / `git` |
 
 ### 1.3 本地暗黑安全 SVG 图标（禁用外链 CDN）
 二级标题默认推荐纯文字排版；若希望增强区块视觉锚点，可挂载统一规格单色 SVG：
