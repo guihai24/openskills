@@ -46,7 +46,7 @@ for skill in skills/*/; do cp -r "$skill" ~/.openclaw/skills/; done
 | Skill | Description | Category |
 |-------|-------------|----------|
 | [sentinel](skills/sentinel/) | Unified security — skill vetting, dependency interception (3-layer defense), project health check, system audit | Security |
-| [readme-writer](skills/readme-writer/) | Write and review READMEs with real demo imagery, self-contained deployment prompts, and brand-faithful badges | Docs |
+| [readme-writer](skills/readme-writer/) | Write and review READMEs with real demos, self-contained prompts, brand-faithful badges, and risk-appropriate disclosures | Docs |
 | [blog-pipeline](skills/blog-pipeline/) | End-to-end blog writing pipeline with style enforcement and independent review | Writing |
 | [public-apis](skills/public-apis/) | Find and recommend free public APIs across 51 categories | Dev |
 | [opportunity-radar](skills/opportunity-radar/) | Indie dev opportunity discovery — 10 transformation strategies to find software business ideas | Business |
